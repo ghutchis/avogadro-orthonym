@@ -2,13 +2,13 @@ version: 7
 platforms:
 - name: linux-64
   virtual-packages:
-  - __unix=0=0
+  - __unix=0
   - __linux=4.18
   - __glibc=2.28
   - __archspec=0=x86_64
 - name: osx-arm64
   virtual-packages:
-  - __unix=0=0
+  - __unix=0
   - __osx=13.0
   - __archspec=0=m1
 - name: win-64
@@ -92,11 +92,11 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/python_abi-3.14-9_cp314.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/tzdata-2026c-h151e31d_0.conda
       - pypi: ./
+      - pypi: https://files.pythonhosted.org/packages/28/90/c6fd03ec19fc558a513adaf94a60ba1a38d3309210f73fdd2160f778c7e4/orthonym-1.2.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/45/8f/9beacf79ca7c650688ad0baa80931adb988fe6e6e5d5903c23cc3dbd70eb/numpy-2.5.3-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/5c/44/c85361f65dbe00eea8576ee467c768d25129989efb76e94f205e9ca9bb46/pillow-12.3.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/92/32/95245f5960b168ea4503529d174e48da5034ed14e8fc170f3a4ab9c3c269/rdkit-2026.3.5-cp314-cp314-manylinux_2_28_x86_64.whl
-      - pypi: https://files.pythonhosted.org/packages/b2/2c/e79e8e8ff21868ef569f43cb1dfd374a6ab4a7beb71b116177f0df283aec/orthonym-1.0.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/b2/7f/858a229a9525bc717594dc394cc1d0677c786513285da54d0c0ba90d9342/jpype1-1.7.1-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/e9/44/27e3cee3dcdb3b7bc09727b642bdbfcd098490ea77df04611db9060d7722/lxml-6.1.3-cp314-cp314-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl
       osx-arm64:
@@ -122,10 +122,10 @@ environments:
       - pypi: ./
       - pypi: https://files.pythonhosted.org/packages/0c/15/fc75a70b0af6021d0ea16811f1fc71cc42cd06ce90fe10f007a69b2eed84/lxml-6.1.3-cp314-cp314-macosx_10_15_universal2.whl
       - pypi: https://files.pythonhosted.org/packages/0f/1f/654a3c6364ff0eeca92f140911507497bc8a9a450b3612fc42d889bdc338/rdkit-2026.3.5-cp314-cp314-macosx_11_0_arm64.whl
+      - pypi: https://files.pythonhosted.org/packages/28/90/c6fd03ec19fc558a513adaf94a60ba1a38d3309210f73fdd2160f778c7e4/orthonym-1.2.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/5b/1d/9ee10b1aad9f01ea6ac6159981120eb5ace01962f9cfaa7de6b911de3eb8/jpype1-1.7.1-1-cp314-cp314-macosx_11_0_universal2.whl
       - pypi: https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/9e/59/abcc2d8def4fd60eec7d87f92d27c13448ffd9ab14339bcc63a0d7a2fdea/numpy-2.5.3-cp314-cp314-macosx_11_0_arm64.whl
-      - pypi: https://files.pythonhosted.org/packages/b2/2c/e79e8e8ff21868ef569f43cb1dfd374a6ab4a7beb71b116177f0df283aec/orthonym-1.0.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c7/da/32c752228ae345f489e3a42499d817b6c3996da7e8a3bc7a04fc806b243b/pillow-12.3.0-cp314-cp314-macosx_11_0_arm64.whl
       win-64:
       - conda: https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.7.22-h4c7d964_0.conda
@@ -152,9 +152,9 @@ environments:
       - pypi: ./
       - pypi: https://files.pythonhosted.org/packages/09/d0/adba12d654a84c8e2af8c401acf3fe6b85d98f2ee1f6c29afecae826e871/jpype1-1.7.1-cp314-cp314-win_amd64.whl
       - pypi: https://files.pythonhosted.org/packages/0f/bc/5811cc73cac05e324e05ba9b0924e1a163a317a167ede8a9c748b11db30a/lxml-6.1.3-cp314-cp314-win_amd64.whl
+      - pypi: https://files.pythonhosted.org/packages/28/90/c6fd03ec19fc558a513adaf94a60ba1a38d3309210f73fdd2160f778c7e4/orthonym-1.2.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/a4/73/d2c08231e4fde7e415501fd02c715d96e98599b2d8384445933944152984/numpy-2.5.3-cp314-cp314-win_amd64.whl
-      - pypi: https://files.pythonhosted.org/packages/b2/2c/e79e8e8ff21868ef569f43cb1dfd374a6ab4a7beb71b116177f0df283aec/orthonym-1.0.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/cc/e3/e6442f51afed6ed9e75468576721a7df1a64d20306d30201824dc6b8682b/rdkit-2026.3.5-cp314-cp314-win_amd64.whl
       - pypi: https://files.pythonhosted.org/packages/f1/e0/492879f69d94f91f60fc8cd05ba03650e9520afebb2fb7aa12777d7c7f38/pillow-12.3.0-cp314-cp314-win_amd64.whl
 packages:
@@ -1715,7 +1715,7 @@ packages:
 - pypi: ./
   name: avogadro-orthonym
   requires_dist:
-  - orthonym>=1.0.5
+  - orthonym>=1.2.0
   - rdkit
   requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/09/d0/adba12d654a84c8e2af8c401acf3fe6b85d98f2ee1f6c29afecae826e871/jpype1-1.7.1-cp314-cp314-win_amd64.whl
@@ -1755,6 +1755,31 @@ packages:
   - beautifulsoup4 ; extra == 'htmlsoup'
   - lxml-html-clean ; extra == 'html-clean'
   requires_python: '>=3.8'
+- pypi: https://files.pythonhosted.org/packages/28/90/c6fd03ec19fc558a513adaf94a60ba1a38d3309210f73fdd2160f778c7e4/orthonym-1.2.0-py3-none-any.whl
+  name: orthonym
+  version: 1.2.0
+  sha256: 526f96afddfa5dedd19e08be647e2874fe40a96f631653b82890f9855f15f790
+  requires_dist:
+  - jpype1==1.7.1
+  - lxml==6.1.3
+  - rdkit==2026.3.5
+  - black==26.3.1 ; extra == 'dev'
+  - mypy==1.20.2 ; extra == 'dev'
+  - pytest-benchmark==5.2.3 ; extra == 'dev'
+  - pytest-cov==7.1.0 ; extra == 'dev'
+  - pytest-timeout==2.4.0 ; extra == 'dev'
+  - pytest-xdist==3.8.0 ; extra == 'dev'
+  - pytest==9.0.3 ; extra == 'dev'
+  - rapidfuzz==3.14.5 ; extra == 'dev'
+  - requests==2.33.1 ; extra == 'dev'
+  - ruff==0.15.12 ; extra == 'dev'
+  - myst-parser==5.1.0 ; extra == 'docs'
+  - shibuya==2026.7.12 ; extra == 'docs'
+  - sphinx-argparse==0.6.1 ; extra == 'docs'
+  - sphinx-copybutton==0.5.2 ; extra == 'docs'
+  - sphinx==9.1.0 ; extra == 'docs'
+  - jpype1==1.7.1 ; extra == 'jvm'
+  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/45/8f/9beacf79ca7c650688ad0baa80931adb988fe6e6e5d5903c23cc3dbd70eb/numpy-2.5.3-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
   name: numpy
   version: 2.5.3
@@ -1823,30 +1848,6 @@ packages:
   version: 2.5.3
   sha256: 2c25dfa72943e4336ddb6b0ee4277b47a0c85bede0807530ec68103bf58e2c10
   requires_python: '>=3.12'
-- pypi: https://files.pythonhosted.org/packages/b2/2c/e79e8e8ff21868ef569f43cb1dfd374a6ab4a7beb71b116177f0df283aec/orthonym-1.0.5-py3-none-any.whl
-  name: orthonym
-  version: 1.0.5
-  sha256: 318a878c53cece2af566f6b0ab0e3159a3ee66212f3e42cecfd1940b0f621741
-  requires_dist:
-  - jpype1==1.7.1
-  - lxml==6.1.3
-  - rdkit==2026.3.5
-  - black==26.3.1 ; extra == 'dev'
-  - mypy==1.20.2 ; extra == 'dev'
-  - pytest-benchmark==5.2.3 ; extra == 'dev'
-  - pytest-cov==7.1.0 ; extra == 'dev'
-  - pytest-xdist==3.8.0 ; extra == 'dev'
-  - pytest==9.0.3 ; extra == 'dev'
-  - rapidfuzz==3.14.5 ; extra == 'dev'
-  - requests==2.33.1 ; extra == 'dev'
-  - ruff==0.15.12 ; extra == 'dev'
-  - myst-parser==5.1.0 ; extra == 'docs'
-  - shibuya==2026.7.12 ; extra == 'docs'
-  - sphinx-argparse==0.6.1 ; extra == 'docs'
-  - sphinx-copybutton==0.5.2 ; extra == 'docs'
-  - sphinx==9.1.0 ; extra == 'docs'
-  - jpype1==1.7.1 ; extra == 'jvm'
-  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/b2/7f/858a229a9525bc717594dc394cc1d0677c786513285da54d0c0ba90d9342/jpype1-1.7.1-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
   name: jpype1
   version: 1.7.1

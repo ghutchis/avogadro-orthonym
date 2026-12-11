@@ -1,11 +1,11 @@
 [project]
 name = "avogadro-orthonym"
-version = "0.1.1"
+version = "0.1.2"
 description = "Orthonym IUPAC naming plugin for Avogadro 2"
 authors = [{name = "Geoff Hutchison", email = "geoff.hutchison@gmail.com"}]
 license = "BSD-3-Clause"
 requires-python = ">=3.11"
-dependencies = ["orthonym>=1.1.0", "rdkit"]
+dependencies = ["orthonym>=1.2.0", "rdkit"]
 
 [project.scripts]
 avogadro-orthonym = "avogadro_orthonym:main"
